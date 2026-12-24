@@ -312,7 +312,7 @@ nav a:hover {
   object-fit: cover;
   align-items: end;
   width: 100vw;
-  height: 90vh;
+  /* height: 90vh; */
 }
 
 .hero h1 {
@@ -652,6 +652,9 @@ section {
 
 }
 
+.button{
+  margin-top: 20px;
+}
 /* =============================== */
 
 .about-company {
