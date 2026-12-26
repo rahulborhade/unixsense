@@ -441,10 +441,30 @@ section {
     gap: 30px;
   }
 }
+.gridS {
+  display: grid;
+  /* grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); */
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+@media (max-width: 1024px) {
+  .gridS {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .gridS {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}
 
 .card {
   background: #fff;
   padding: 35px;
+  gap: 8px;
   border-radius: 16px;
   box-shadow: 0 12px 30px rgba(0, 0, 0, .08);
   border-top: 5px solid #67C61A;
@@ -1226,6 +1246,7 @@ section {
   display: flex;
   flex-direction: column;
   height: 100%;
+  gap: 10PX;
   transition: .35s;
 }
 
@@ -2400,4 +2421,28 @@ section {
   .hero-arrow {
     padding: 10px;
   }
+}
+
+.read-more-btn {
+    color: #555555;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.read-more-btn:hover {
+    text-decoration: underline;
+}
+
+.full-text {
+    display: none;
+}
+
+.read-more-text.expanded .short-text {
+    display: none;
+}
+
+.read-more-text.expanded .full-text {
+    display: inline;
 }

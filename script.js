@@ -112,3 +112,16 @@ document.querySelectorAll("#navbar a").forEach(link => {
     });
 
 });
+
+document.querySelectorAll('.read-more-btn').forEach(button => {
+    button.addEventListener('click', function(e) {
+        e.preventDefault();
+
+        const paragraph = this.closest('.read-more-text');
+        paragraph.classList.toggle('expanded');
+
+        this.textContent = paragraph.classList.contains('expanded')
+            ? ' Read Less'
+            : 'Read More';
+    });
+});
