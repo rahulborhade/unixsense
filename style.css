@@ -305,14 +305,24 @@ nav a:hover {
 }
 
 .banner-img {
-  padding: 90px 0px 0px 0px !important;
+  padding: 90px 0 0 0 !important;
+  width: 100%;
+  overflow: hidden;
 }
 
 .banner-img img {
+  display: block;
+  width: 100%;
+  height: auto;
   object-fit: cover;
-  align-items: end;
-  width: 100vw;
-  /* height: 90vh; */
+}
+
+@media (max-width: 320px) {
+  .banner-img img {
+    width: 100% !important;
+    height: 35vh !important;
+    object-fit: cover !important;
+  }
 }
 
 .hero h1 {
@@ -436,11 +446,13 @@ section {
     grid-template-columns: 1fr;
     gap: 30px;
   }
+
   .grid {
     grid-template-columns: 1fr;
     gap: 30px;
   }
 }
+
 .gridS {
   display: grid;
   /* grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); */
@@ -672,9 +684,10 @@ section {
 
 }
 
-.button{
+.button {
   margin-top: 20px;
 }
+
 /* =============================== */
 
 .about-company {
@@ -2424,25 +2437,25 @@ section {
 }
 
 .read-more-btn {
-    color: #555555;
-    font-weight: 600;
-    text-decoration: none;
-    cursor: pointer;
-    white-space: nowrap;
+  color: #555555;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  white-space: nowrap;
 }
 
 .read-more-btn:hover {
-    text-decoration: underline;
+  text-decoration: underline;
 }
 
 .full-text {
-    display: none;
+  display: none;
 }
 
 .read-more-text.expanded .short-text {
-    display: none;
+  display: none;
 }
 
 .read-more-text.expanded .full-text {
-    display: inline;
+  display: inline;
 }
