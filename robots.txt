@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /home2.html
+
+Sitemap: https://unixsense.in/sitemap.xml
